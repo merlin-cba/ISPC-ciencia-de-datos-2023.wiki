@@ -1,0 +1,1 @@
+Aquí iremos aportando ideas y desarrollando la interfaz para la interacción usuario-información
