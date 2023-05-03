@@ -10,3 +10,4 @@ Esto nos dara el link, como usamos la funcion de pandas read_html() lo dejamos e
 
 ![image](https://user-images.githubusercontent.com/32149800/235812604-eab30c5d-1609-42d5-8108-aab64e3d7a4f.png)
 
+Este link lo usamos en la variable _url_ de nuestro script de carga.
