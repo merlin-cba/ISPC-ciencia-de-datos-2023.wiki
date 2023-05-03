@@ -10,4 +10,6 @@ Esto nos dara el link, como usamos la funcion de pandas read_html() lo dejamos e
 
 ![image](https://user-images.githubusercontent.com/32149800/235812604-eab30c5d-1609-42d5-8108-aab64e3d7a4f.png)
 
-Este link lo usamos en la variable _url_ de nuestro script de carga.
+Este link lo usamos en la variable _url_ de nuestro script de carga. Finalmente aclaro que vamos a dejar tildada la opcion para que se actualice la planilla automáticamente, si la planilla tiene nuevas cargas, el usuario no debe hacer estos pasos nuevamente.
+
+![image](https://user-images.githubusercontent.com/32149800/235813072-39d17d7e-8a1f-4fd2-9dac-e4b132ab09f1.png)
